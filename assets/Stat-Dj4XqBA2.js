@@ -1,0 +1,1 @@
+import{j as s}from"./index-DXPkfP6e.js";function c({label:a,value:t,accent:e}){return s.jsxs("div",{className:`stat ${e?"accent":""}`,children:[s.jsx("span",{className:"stat-label",children:a}),s.jsx("span",{className:"stat-value",children:t})]})}export{c as S};

@@ -1,0 +1,1 @@
+import{j as e}from"./index-DXPkfP6e.js";function t({title:l,sub:r,cta:s,onClick:n}){return e.jsx("div",{className:"overlay",children:e.jsxs("div",{className:"overlay-card",children:[e.jsx("h2",{children:l}),r&&e.jsx("p",{children:r}),s&&e.jsx("button",{type:"button",className:"btn-yellow",onClick:n,children:s})]})})}export{t as O};
